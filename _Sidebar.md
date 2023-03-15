@@ -1,5 +1,5 @@
 **Installation**
 - Chrome 
 - Edge
-- Opera
+- [Opera](Installation---Opera)
 - [Brave](Installation---Brave)
