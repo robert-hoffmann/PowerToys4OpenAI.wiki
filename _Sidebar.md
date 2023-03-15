@@ -1,4 +1,4 @@
 **Installation**
 - Chrome 
 - Edge
-- [Opera](Installation---Opera)
+- [Opera](Opera,-configuration)
