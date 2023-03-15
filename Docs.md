@@ -1,10 +1,14 @@
-Welcome to the PowerToys4OpenAI wiki!
+### Welcome to the PowerToys4OpenAI wiki!
 
 
 *This section will hold information about installing, configuring, and edge cases*
 
 
 **Installation**
-- Chrome 
-- Edge
-- [Opera](Opera,-configuration)
+- **Chrome** 
+- **Edge**
+- **[Opera](Opera,-configuration)**
+
+**Other**
+- **[Issues](https://github.com/robert-hoffmann/PowerToys4OpenAI/issues)**
+- **[Roadmap](https://github.com/users/robert-hoffmann/projects/1/views/1)**
