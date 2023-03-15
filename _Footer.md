@@ -1,1 +1,1 @@
-PowerToys for OpenAI ™ | I-Technology.NET ©2023
+PowerToys for OpenAI ™ | I-Technology ©2023
