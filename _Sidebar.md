@@ -1,5 +1,6 @@
 **Installation**
-- Chrome
+- Chrome 
 - Edge
 - Opera
 - Brave
+[Link Text](Installation---Brave)
