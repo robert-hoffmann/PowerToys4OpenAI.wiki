@@ -1,3 +1,4 @@
-If you are using AdBlock, please disable it on the google search results page
+Installation for Microsoft Edge is exactly the same as for Google Chrome, except you have the choice of either installing it from the Edge store, or from de Chrome Store
 
-[Chrome](Chrome)
+[See here](Chrome)
+
