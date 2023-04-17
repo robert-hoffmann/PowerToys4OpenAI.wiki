@@ -1,6 +1,9 @@
-You can install the extension directly from the Chrome store
+To install the extension for Opera, you will need to get it from the Chrome Store
 
-**However to make it work in Opera, you must**
+[See here](Chrome)
+
+
+**However to make it work correctly in Opera, you must also**
 
 Enable "Allow access to search page results" in the extension management page
 
