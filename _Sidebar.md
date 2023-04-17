@@ -1,4 +1,4 @@
 **Installation**
-- [Chrome: installation & configuration](Chrome)
+- [Chrome](Chrome)
 - [Edge](Edge)
 - [Opera](Opera)
