@@ -5,9 +5,9 @@
 
 
 **Installation**
-- **Chrome** 
-- **Edge**
-- **[Opera](Opera,-configuration)**
+- **[Chrome](Chrome)** 
+- **[Edge](Edge)**
+- **[Opera](Opera)**
 
 **Other**
 - **[Issues](https://github.com/robert-hoffmann/PowerToys4OpenAI/issues)**
