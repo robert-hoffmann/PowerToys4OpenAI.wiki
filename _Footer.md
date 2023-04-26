@@ -1,1 +1,1 @@
-PowerToys for OpenAI ™ | I-Technology ©2023
+PowerToys for OpenAI ™ | Robert Hoffmann ©2023
