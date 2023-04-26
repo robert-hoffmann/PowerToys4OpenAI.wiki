@@ -5,8 +5,9 @@ Head over to the [Chrome Store page](https://chrome.google.com/webstore/detail/p
 
 Once installed, the settings panel will open.
 
-This is where you will need to configure your OpenAI API key
+**Make sure you have an API Key**: [see here](https://www.onmsft.com/how-to/how-to-get-an-openai-api-key/)
 
+Now enter your API Key
 ![image](https://user-images.githubusercontent.com/5472296/232509289-0e1c13b1-4e77-4688-adb5-3ff7f19e25dd.png)
 
 
