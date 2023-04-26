@@ -1,7 +1,7 @@
-### Welcome to the PowerToys4OpenAI wiki!
+### Welcome to the PowerToys for OpenAI ™ wiki!
 
 
-*This section will hold information about installing, configuring, and edge cases*
+*This section holds information on installing, configuring, and issues*
 
 
 **Installation**
