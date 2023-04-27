@@ -28,3 +28,10 @@ It should be grayed out like this ![image](https://user-images.githubusercontent
 If you want to see a full product walkthrough (3min), to see how to make the best of this extension
 
 * Click [here](https://youtu.be/XQdmyRdIgy8) (YouTube)
+
+---
+
+Quick overview of Search Companion layout/functionality
+
+![image](https://user-images.githubusercontent.com/5472296/234814847-143427d2-1088-4ec3-9731-da90e359f8b3.png)
+
