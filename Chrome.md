@@ -18,7 +18,7 @@ You can the just hit close, and you can close the tab that was automatically ope
 
 **If you are using AdBlock, please disable it on the google search results page**
 
-It should be greyed out like this ![image](https://user-images.githubusercontent.com/5472296/234813033-1ca46b27-89b3-44ee-9266-80f665564a3b.png)
+It should be grayed out like this ![image](https://user-images.githubusercontent.com/5472296/234813033-1ca46b27-89b3-44ee-9266-80f665564a3b.png)
 
 
 **Now when you do a search on Google you will see the Search Companion show up on the right side**
