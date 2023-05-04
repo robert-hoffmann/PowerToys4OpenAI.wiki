@@ -1,4 +1,4 @@
-Head over to the [Chrome Store page](https://chrome.google.com/webstore/detail/powertoys-for-openai/haijiigmikhgoflpocajpfldmjcfbdpa), or [Edge Store page](https://chrome.google.com/webstore/detail/powertoys-for-openai/haijiigmikhgoflpocajpfldmjcfbdpa), and add the extension
+Head on over to the [Chrome Store page](https://chrome.google.com/webstore/detail/powertoys-for-openai/haijiigmikhgoflpocajpfldmjcfbdpa), or [Edge Store page](https://chrome.google.com/webstore/detail/powertoys-for-openai/haijiigmikhgoflpocajpfldmjcfbdpa), and start by adding the extension
 
 ![image](https://user-images.githubusercontent.com/5472296/232507945-c533ec56-6ac6-48c0-8baa-98d0c4ff7d3a.png)
 
@@ -6,13 +6,13 @@ Head over to the [Chrome Store page](https://chrome.google.com/webstore/detail/p
 
 Once installed, the settings panel will open.
 
-**Make sure you have an API Key**
+**Make sure you have an OpenAI API Key**
 * [Follow these steps if you need an API key](https://www.onmsft.com/how-to/how-to-get-an-openai-api-key/)
 
-**Enter your API Key**
+**Enter your OpenAI API Key**
 ![image](https://user-images.githubusercontent.com/5472296/232509289-0e1c13b1-4e77-4688-adb5-3ff7f19e25dd.png)
 
-You can the just hit close, and you can close the tab that was automatically opened
+You can then hit close, and also close the tab that was automatically opened
 
 ---
 
