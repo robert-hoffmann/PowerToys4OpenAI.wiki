@@ -1,4 +1,4 @@
-Head over to the [Edge Store page](https://chrome.google.com/webstore/detail/powertoys-for-openai/haijiigmikhgoflpocajpfldmjcfbdpa), and add the extension
+Head over to the [Edge Store page](https://chrome.google.com/webstore/detail/powertoys-for-openai/haijiigmikhgoflpocajpfldmjcfbdpa), and start by adding the extension
 
 ![image](https://user-images.githubusercontent.com/5472296/234811295-fb104d8d-59c0-4441-aedf-4baa9750a301.png)
 
